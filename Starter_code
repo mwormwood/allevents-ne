@@ -1,0 +1,11 @@
+# Clone your new repo (replace with your GitHub username)
+git clone https://github.com/mwormwood/allevents-ne.git
+cd allevents-ne
+
+# Initialize Next.js starter with Tailwind
+npx create-next-app@latest . --typescript --tailwind --eslint --src-dir --app
+
+# Commit initial Next.js boilerplate
+git add .
+git commit -m "Initial Next.js setup with Tailwind"
+git push origin main
